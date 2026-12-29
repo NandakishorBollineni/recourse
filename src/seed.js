@@ -53,7 +53,9 @@ async function seed({ reset = false, apiKey } = {}) {
   }
 
   const ingested = [];
-  for (const packet of PACKETS) {
+  // The last fixture is left un-ingested so the console has a real file to
+  // ingest on camera; the seed only pushes the first three.
+  for (const packet of PACKETS.filter((p) => !p.fresh)) {
     const raw = build835(packet);
     const result = await ingest({ orgId: ORG.id, filename: packet.filename, raw, actor: 'seed' });
     ingested.push({ filename: packet.filename, duplicate: result.duplicate, cases: result.cases.length, security: result.security.length });

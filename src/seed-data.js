@@ -33,6 +33,8 @@ const CLAIMS = [
   { claim_number: 'CLM-2401-07', payer_id: 'payer_blueshield', patient_ref: 'PT-88181', dos: '2026-09-28', cpt: '99213', units: 1, billed: 18500, paid: 0, patient_resp: 0, carc: '18', group: 'CO', auth: null, note: 'Original claim already paid on CLM-2401-01.' },
   { claim_number: 'CLM-2401-08', payer_id: 'payer_aetna', patient_ref: 'PT-88190', dos: '2026-09-30', cpt: '99213', units: 1, billed: 24000, paid: 0, patient_resp: 0, carc: '97', group: 'CO', auth: null, note: 'Bundled into the same-day procedure.' },
   { claim_number: 'CLM-2401-09', payer_id: 'payer_blueshield', patient_ref: 'PT-88201', dos: '2026-09-15', cpt: '99214', units: 1, billed: 31000, paid: 0, patient_resp: 0, carc: '999', group: 'CO', auth: null, note: 'Code the desk table does not carry; the model decides this one.' },
+  { claim_number: 'CLM-2401-10', payer_id: 'payer_blueshield', patient_ref: 'PT-88214', dos: '2026-10-02', cpt: '99213', units: 1, billed: 18500, paid: 0, patient_resp: 0, carc: '197', group: 'CO', auth: 'AUTH-90210', note_ref: null, note: 'Second authorization denial, held back from the seed so the desk can be shown ingesting a fresh file.' },
+  { claim_number: 'CLM-2401-11', payer_id: 'payer_blueshield', patient_ref: 'PT-88220', dos: '2026-10-05', cpt: '99214', units: 1, billed: 31000, paid: 24800, patient_resp: 0, carc: '45', group: 'CO', auth: null, note_ref: null, note: 'Paid 80 percent of a 165 dollar contract rate.' },
 ];
 
 const PACKETS = [
@@ -47,6 +49,13 @@ const PACKETS = [
     payer_code: '60054',
     claims: ['CLM-2401-04', 'CLM-2401-08'],
     note: null,
+  },
+  {
+    filename: 'era-2026-12-28-blueshield-fresh.835',
+    payer_code: 'XV12345',
+    claims: ['CLM-2401-10', 'CLM-2401-11'],
+    note: null,
+    fresh: true,
   },
   {
     filename: 'era-2026-12-24-uhc-medicare.835',

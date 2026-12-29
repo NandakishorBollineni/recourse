@@ -65,9 +65,10 @@
       <div class="body">
         <p class="small muted">Paste an 835 file or load one of the fixtures. Intake parses it, matches each service line to the claim master, opens a case per line and queues the agents. Re-posting the same bytes is a no-op.</p>
         <div style="display:flex; gap:8px; margin-bottom:10px; flex-wrap:wrap">
-          <button data-fixture="0">Load Blue Shield fixture</button>
-          <button data-fixture="1">Load Aetna fixture</button>
-          <button data-fixture="2">Load UHC / Medicare fixture (carries a planted injection attempt)</button>
+          <button data-fixture="0">Blue Shield ERA (5 denials)</button>
+          <button data-fixture="1">Aetna ERA (2 denials)</button>
+          <button data-fixture="2">Blue Shield ERA, fresh file (2 denials)</button>
+          <button data-fixture="3">UHC / Medicare ERA (carries a planted injection attempt)</button>
         </div>
         <input type="text" id="ingest-filename" value="upload-835.txt" style="margin-bottom:10px">
         <textarea id="ingest-raw" rows="14" placeholder="ISA*00*..."></textarea>

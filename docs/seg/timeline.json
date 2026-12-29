@@ -1,0 +1,65 @@
+[
+ {
+  "i": 1,
+  "start": 0.0,
+  "dur": 14.28,
+  "chars": 260,
+  "text": "A medical billing team does not get paid on the claim it sen"
+ },
+ {
+  "i": 2,
+  "start": 14.28,
+  "dur": 11.37,
+  "chars": 207,
+  "text": "Here is a real 835 remittance file going in. The intake agen"
+ },
+ {
+  "i": 3,
+  "start": 25.65,
+  "dur": 28.62,
+  "chars": 521,
+  "text": "Triage decides what each one is worth doing about. A denied "
+ },
+ {
+  "i": 4,
+  "start": 54.27,
+  "dur": 8.02,
+  "chars": 146,
+  "text": "Policy is arithmetic, not a model. The deadline is the date "
+ },
+ {
+  "i": 5,
+  "start": 62.29,
+  "dur": 7.8,
+  "chars": 142,
+  "text": "The draft agent writes the appeal, and it may not write a nu"
+ },
+ {
+  "i": 6,
+  "start": 70.09,
+  "dur": 19.88,
+  "chars": 362,
+  "text": "Then the part that makes this safe to leave running. The ver"
+ },
+ {
+  "i": 7,
+  "start": 89.97,
+  "dur": 9.45,
+  "chars": 172,
+  "text": "The cases that pass wait here, for a biller. Approving one b"
+ },
+ {
+  "i": 8,
+  "start": 99.42,
+  "dur": 24.39,
+  "chars": 444,
+  "text": "Underneath: the queue is Postgres with row locking, leases a"
+ },
+ {
+  "i": 9,
+  "start": 123.81,
+  "dur": 10.55,
+  "chars": 192,
+  "text": "What it does not do: it does not file, it does not claim a m"
+ }
+]

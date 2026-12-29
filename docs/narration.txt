@@ -1,0 +1,17 @@
+A medical billing team does not get paid on the claim it sends. It gets paid on the remittance advice that comes back, and every line of that file that does not pay in full is a decision with a deadline attached. This is Recourse: a desk that works that queue.
+
+Here is a real 835 remittance file going in. The intake agent parses the segments, matches each service line to the claim master, and opens one case per line. Nine denials across four payers, in three files.
+
+Triage decides what each one is worth doing about. A denied authorization is an appeal, because the claim master holds the authorization number. A coding denial is a corrected claim. A line paid below the contracted rate is an underpayment, and the desk proves it against the contract rather than guessing. A deductible is patient responsibility, and a duplicate is written off. For codes the rules table does not carry, the model chooses from a closed set of actions, and its answer is validated before anything uses it.
+
+Policy is arithmetic, not a model. The deadline is the date of service plus that payer's window, and it is different for every payer in the queue.
+
+The draft agent writes the appeal, and it may not write a number. Every figure, code and date in the letter has to cite a stored evidence row.
+
+Then the part that makes this safe to leave running. The verify agent checks the draft against the evidence. Every amount must trace to a row, every citation must resolve, and no placeholder may survive. This case fails, because the proof it needs, the clearinghouse acceptance, is not on file. It goes to a human with the reason attached instead of being filed.
+
+The cases that pass wait here, for a biller. Approving one builds the packet: the letter, and the evidence table behind it. Nothing is submitted to a payer by the software.
+
+Underneath: the queue is Postgres with row locking, leases and backoff, so a killed worker does not lose work. The audit log is append-only and hash chained. Verify recomputes it, and editing history would break it. And documents are data, not instructions: one of these remittance files carries a planted attempt to tell the desk to approve a claim automatically. It was caught, withheld from the model, and the case was still worked normally.
+
+What it does not do: it does not file, it does not claim a measured recovery rate, and it does not hide when the model was unavailable. Everything on this screen traces to a row in a database.

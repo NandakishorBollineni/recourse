@@ -2,64 +2,64 @@
  {
   "i": 1,
   "start": 0.0,
-  "dur": 14.28,
+  "dur": 14.26,
   "chars": 260,
-  "text": "A medical billing team does not get paid on the claim it sen"
+  "text": "A medical billing team does not get paid on the cl"
  },
  {
   "i": 2,
-  "start": 14.28,
-  "dur": 11.37,
+  "start": 14.26,
+  "dur": 11.35,
   "chars": 207,
-  "text": "Here is a real 835 remittance file going in. The intake agen"
+  "text": "Here is a real 835 remittance file going in. The i"
  },
  {
   "i": 3,
-  "start": 25.65,
-  "dur": 28.62,
+  "start": 25.61,
+  "dur": 28.57,
   "chars": 521,
-  "text": "Triage decides what each one is worth doing about. A denied "
+  "text": "Triage decides what each one is worth doing about."
  },
  {
   "i": 4,
-  "start": 54.27,
-  "dur": 8.02,
+  "start": 54.18,
+  "dur": 8.01,
   "chars": 146,
-  "text": "Policy is arithmetic, not a model. The deadline is the date "
+  "text": "Policy is arithmetic, not a model. The deadline is"
  },
  {
   "i": 5,
-  "start": 62.29,
-  "dur": 7.8,
+  "start": 62.19,
+  "dur": 7.79,
   "chars": 142,
-  "text": "The draft agent writes the appeal, and it may not write a nu"
+  "text": "The draft agent writes the appeal, and it may not "
  },
  {
   "i": 6,
-  "start": 70.09,
-  "dur": 19.88,
-  "chars": 362,
-  "text": "Then the part that makes this safe to leave running. The ver"
+  "start": 69.98,
+  "dur": 19.03,
+  "chars": 347,
+  "text": "Then the part that makes this safe to leave runnin"
  },
  {
   "i": 7,
-  "start": 89.97,
-  "dur": 9.45,
+  "start": 89.01,
+  "dur": 9.43,
   "chars": 172,
-  "text": "The cases that pass wait here, for a biller. Approving one b"
+  "text": "The cases that pass wait here, for a biller. Appro"
  },
  {
   "i": 8,
-  "start": 99.42,
-  "dur": 24.39,
+  "start": 98.44,
+  "dur": 24.35,
   "chars": 444,
-  "text": "Underneath: the queue is Postgres with row locking, leases a"
+  "text": "Underneath: the queue is Postgres with row locking"
  },
  {
   "i": 9,
-  "start": 123.81,
-  "dur": 10.55,
+  "start": 122.79,
+  "dur": 10.53,
   "chars": 192,
-  "text": "What it does not do: it does not file, it does not claim a m"
+  "text": "What it does not do: it does not file, it does not"
  }
 ]

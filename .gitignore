@@ -4,3 +4,6 @@ node_modules/
 *.log
 .DS_Store
 recordings/
+docs/rawA/
+docs/rawB/
+docs/seg/

@@ -8,7 +8,7 @@ Policy is arithmetic, not a model. The deadline is the date of service plus that
 
 The draft agent writes the appeal, and it may not write a number. Every figure, code and date in the letter has to cite a stored evidence row.
 
-Then the part that makes this safe to leave running. The verify agent checks the draft against the evidence. Every amount must trace to a row, every citation must resolve, and no placeholder may survive. This case fails, because the proof it needs, the clearinghouse acceptance, is not on file. It goes to a human with the reason attached instead of being filed.
+Then the part that makes this safe to leave running. The verify agent checks the draft against the evidence. Every amount must trace to a row, every citation must resolve, and no placeholder may survive. This case fails, because the clinical note the appeal needs is not on file. It goes to a human with the reason attached instead of being filed.
 
 The cases that pass wait here, for a biller. Approving one builds the packet: the letter, and the evidence table behind it. Nothing is submitted to a payer by the software.
 

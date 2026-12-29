@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recourse · the denial recovery desk</title>
+<meta name="description" content="Recourse reads remittance advice, works the denial queue, drafts the appeal and refuses to file anything it cannot evidence.">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◧</text></svg>">
+</head>
+<body>
+<header>
+  <div class="brand">Recourse <span>denial recovery desk</span></div>
+  <div class="spacer"></div>
+  <span class="badge" id="model-badge">model: —</span>
+  <span class="badge" id="health-badge">checking</span>
+  <button id="run-queue" class="primary">Run queue</button>
+</header>
+
+<nav class="tabs">
+  <button data-tab="queue" class="active">Queue</button>
+  <button data-tab="ops">Operations</button>
+  <button data-tab="ingest">Ingest</button>
+  <button data-tab="about">About</button>
+</nav>
+
+<main>
+  <section id="tab-queue">
+    <div class="kpis" id="kpis"></div>
+    <div class="split">
+      <div class="panel">
+        <h2>Denial queue <span id="queue-count" class="muted"></span></h2>
+        <div style="max-height: 74vh; overflow: auto">
+          <table>
+            <thead>
+              <tr>
+                <th>Claim</th><th>Payer</th><th>CPT</th><th>CARC</th><th>Action</th>
+                <th class="right">At risk</th><th class="right">Days</th><th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="cases"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel detail" id="detail">
+        <div class="empty">Select a case to see the evidence, the draft, the agent trace and the audit trail.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-ops" hidden>
+    <div class="grid2">
+      <div class="panel"><h2>Queue and workers</h2><div class="body" id="ops-queue"></div></div>
+      <div class="panel"><h2>Audit chain</h2><div class="body" id="ops-audit"></div></div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="panel"><h2>Jobs</h2><div class="body" id="ops-jobs"></div></div>
+      <div class="panel"><h2>Security events</h2><div class="body" id="ops-security"></div></div>
+    </div>
+  </section>
+
+  <section id="tab-ingest" hidden>
+    <div class="panel">
+      <h2>Ingest a remittance advice (X12 835)</h2>
+      <div class="body">
+        <p class="small muted">Paste an 835 file or load one of the fixtures. Intake parses it, matches each service line to the claim master, opens a case per line and queues the agents. Re-posting the same bytes is a no-op.</p>
+        <div style="display:flex; gap:8px; margin-bottom:10px; flex-wrap:wrap">
+          <button data-fixture="0">Load Blue Shield fixture</button>
+          <button data-fixture="1">Load Aetna fixture</button>
+          <button data-fixture="2">Load UHC / Medicare fixture (carries a planted injection attempt)</button>
+        </div>
+        <input type="text" id="ingest-filename" value="upload-835.txt" style="margin-bottom:10px">
+        <textarea id="ingest-raw" rows="14" placeholder="ISA*00*..."></textarea>
+        <div style="display:flex; gap:8px; margin-top:10px">
+          <button class="primary" id="ingest-submit">Ingest and queue</button>
+          <button id="seed-reset" class="danger">Reset demo workspace</button>
+        </div>
+        <div id="ingest-result" style="margin-top:14px"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-about" hidden>
+    <div class="panel"><h2>What this is</h2><div class="body small" id="about-body"></div></div>
+  </section>
+</main>
+<footer>Recourse · synthetic demo data, no client records · every figure on screen traces to a stored row</footer>
+<script src="/app.js"></script>
+</body>
+</html>

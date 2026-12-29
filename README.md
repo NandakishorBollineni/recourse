@@ -3,7 +3,8 @@
 **The denial recovery desk.** It reads a payer's remittance advice, works the denial queue, drafts the appeal, and refuses to file anything it cannot evidence.
 
 Live: https://recourse-weld.vercel.app
-Walkthrough: `docs/walkthrough.mp4` (2–3 minutes, narrated)
+Walkthrough: https://youtu.be/joZFssM9GOE (2:14, narrated, unlisted) or `docs/walkthrough.mp4`
+Architecture summary (PDF): `docs/recourse-architecture.pdf`
 
 Built for the Zyrelyx Global AI Hackathon, solo entry, between 29 and 31 December 2026.
 
